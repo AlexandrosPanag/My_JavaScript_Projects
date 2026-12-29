@@ -2,7 +2,10 @@
 
 **Contents:** [Basics](#basics) · [Variables](#variables) · [Operators](#operators) · [Conditionals](#conditionals) · [Loops](#loops) · [Functions](#functions) · [Events](#events)
 
+
 **Source & Attribution:** [Coursera](https://www.coursera.org/learn/javascript-programming-essentials/home/)
+
+
 ---
 
 ## Basics
