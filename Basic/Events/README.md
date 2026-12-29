@@ -13,6 +13,6 @@
 * Change event is triggered when the value of an input element changes.
 
 
----
-SOURCE & ATTRIBUTION: https://www.coursera.org/learn/javascript-programming-essentials/
----
+
+## SOURCE & ATTRIBUTION: https://www.coursera.org/learn/javascript-programming-essentials/
+
